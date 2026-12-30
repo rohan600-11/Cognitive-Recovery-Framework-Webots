@@ -1,0 +1,3 @@
+Trial,Fault_Time,Detection_Time,Detection_Latency,Recovery_Start,Safe_State_Time,Recovery_Elapsed_Time,Total_Elapsed_Time,Final_Speed,Result,End_Time,Notes
+1,36.630,37.010,0.380,37.010,39.060,2.050,2.430,0.006,SUCCESS,39.060,"Safe state verified and held for one second"
+2,9.690,10.510,0.820,10.510,12.560,2.050,2.870,0.006,SUCCESS,12.560,"Safe state verified and held for one second"
