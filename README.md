@@ -130,4 +130,4 @@ Ongoing development and experimental validation.
 
 This project is intended as an engineering research prototype and is not a certified automotive safety system.
 
-For implementation details and experimental notes, see the `docs` directory.
+For implementation details and experimental notes, see the `docs` Directory.
